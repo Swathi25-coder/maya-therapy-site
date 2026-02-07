@@ -8,7 +8,7 @@ import CTA from "./components/CTA";
 
 export default function Home() {
   return (
-    <div className="bg-red-950">
+    <div className="bg-primary">
       <Hero />
       <Validation />
       <Services />
